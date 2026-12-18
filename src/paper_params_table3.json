@@ -1,0 +1,8 @@
+{
+  "_note": "Selected hyper-parameter values reported in Table 3 of the paper (12-predictor set). Used only with --use-paper-params.",
+  "RF":       {"n_estimators": 100, "max_depth": 11, "min_samples_leaf": 14, "max_features": 0.5},
+  "XGB":      {"n_estimators": 550, "learning_rate": 0.0472, "max_depth": 2, "subsample": 0.72, "colsample_bytree": 0.669, "reg_lambda": 9.27},
+  "SVM":      {"C": 9.67},
+  "GBDT":     {"max_iter": 600, "learning_rate": 0.175, "max_depth": 2, "min_samples_leaf": 95, "l2_regularization": 0.154},
+  "CatBoost": {"iterations": 1000, "learning_rate": 0.0125, "depth": 5, "l2_leaf_reg": 4.6}
+}

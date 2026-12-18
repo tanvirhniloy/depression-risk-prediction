@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+catboost>=1.2
+optuna>=3.5
+sqlalchemy>=2.0
+shap>=0.44
+lime>=0.2.0.1
+statsmodels>=0.14
+matplotlib>=3.9
+tabulate>=0.9
+joblib>=1.3
